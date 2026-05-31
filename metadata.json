@@ -1,0 +1,6 @@
+{
+  "name": "Smart Pharmacy Manager",
+  "description": "Cloud-based pharmacy management system with AI-powered business insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
